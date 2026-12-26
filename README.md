@@ -6,12 +6,13 @@ O LaunchDAP é uma tela inicial Android feita para deixar a música no centro da
 
 - **Tela inicial de música:** capa em destaque, título e artista, controles, volume e progresso.
 - **Visual que acompanha o álbum:** gradiente baseado nas cores dominantes da capa e barras do sistema adaptadas ao tema.
-- **Modo deitado:** o player reorganiza capa e controles lado a lado quando a tela está na horizontal.
+- **Estilo da tela inicial:** escolha as cores do álbum ou o tema de cor do Android; o relógio e a data podem ficar à esquerda, no centro, à direita ou ocultos.
+- **Modo deitado e em pé:** o player reorganiza capa e controles conforme a orientação, com títulos centralizados e espaçamento adaptável.
 - **Música local e offline:** navegue pelas faixas do aparelho, importe arquivos de áudio e filtre a biblioteca para MP3.
 - **Controle de reprodução:** fila, avançar, voltar, pausar, repetição, aleatório e controles na notificação.
 - **Outros players:** quando o Android e o app de música expõem uma sessão de mídia, o DAP pode mostrar a faixa atual e enviar comandos de reprodução.
-- **Letras:** busca automática na LRCLIB, além de letras fornecidas pelo player, incorporadas ao MP3 ou importadas como arquivo LRC. A beta também oferece romanização e tradução opcional.
-- **Gaveta de apps:** lista em fundo preto; segure um aplicativo para abrir, ver informações, desinstalar, ocultar ou editar nome e ícone.
+- **Letras:** busca automática na LRCLIB, além de letras fornecidas pelo player, incorporadas ao MP3 ou importadas como arquivo LRC. A beta também oferece romanização e tradução opcional para português e outros idiomas.
+- **Gaveta de apps:** usa uma superfície sólida baseada no tema Android; segure um aplicativo para abrir, ver informações, desinstalar, ocultar ou editar nome e ícone.
 - **Aparelhos modestos:** capas e ícones são carregados em segundo plano e o cache é limitado para reduzir o uso de memória. O resultado ainda depende do modelo do celular e da versão do Android.
 
 ## Instalar no celular
@@ -36,7 +37,7 @@ Esta é uma versão beta de depuração, feita para avaliação. O aviso do Andr
 ## Bugs conhecidos e limitações da beta
 
 - **YouTube:** a biblioteca privada, músicas curtidas e login da conta Google ainda não estão integrados. Links públicos podem abrir no player incorporado, mas o DAP não baixa músicas do YouTube para uso offline.
-- **Busca e sincronização de letras:** a busca depende da faixa existir na LRCLIB e de haver conexão. Letras em texto simples usam tempos estimados; apenas letras com marcações de tempo oferecem sincronização precisa. Traduções podem falhar por conexão ou indisponibilidade do serviço externo.
+- **Busca e sincronização de letras:** a busca depende da faixa existir na LRCLIB e de haver conexão. Letras em texto simples usam tempos estimados; apenas letras com marcações de tempo oferecem sincronização precisa. A tradução pede o idioma original e o destino, usa um serviço externo com limite diário e pode falhar por conexão ou indisponibilidade.
 - **Letras de players externos:** sincronização depende de o player publicar texto com marcação de tempo; muitos apps publicam somente título e artista.
 - **Velocidade em players externos:** funciona somente quando o Android e o app de música aceitam o comando. Alguns players ignoram esse controle. O pulso de ritmo fica disponível no player local.
 - **Gestos e botão Início:** o Android ou a interface do fabricante controla os gestos e a tela de recentes. Defina o DAP como tela inicial padrão; o comportamento pode variar entre aparelhos.
