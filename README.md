@@ -1,18 +1,56 @@
-# LaunchDAP Beta 0.0.2
+<p align="center">
+  <img src="assets/identidade/dap-launcher-icon-original.jpg" width="128" alt="Ícone do LaunchDAP">
+</p>
 
-O LaunchDAP é uma tela inicial Android feita para deixar a música no centro da experiência. O projeto mira especialmente celulares mais antigos e inclui uma interface de reprodução em tela cheia, biblioteca local e acesso aos aplicativos instalados.
+<h1 align="center">LaunchDAP</h1>
+<p align="center"><strong>Seu Android, com a música em primeiro plano.</strong></p>
+<p align="center">Beta 0.0.2 · Android 9 ou superior · Cinco temas de reprodução</p>
+<p align="center">
+  <a href="https://github.com/theussantts025-beep/dap-launcher-beta/raw/refs/heads/main/LaunchDAP-Beta-0.0.2.apk"><strong>Baixar APK</strong></a>
+  · <a href="#telas-em-cinco-estilos">Ver os temas</a>
+  · <a href="#instalar-no-celular">Como instalar</a>
+</p>
+
+## Artes para divulgação
+
+<p align="center"><img src="assets/promotional/launchdap-capa-horizontal.png" alt="Apresentação horizontal do LaunchDAP" width="100%"></p>
+<p align="center"><img src="assets/promotional/launchdap-recursos-horizontal.png" alt="Recursos do LaunchDAP em formato horizontal" width="100%"></p>
+<p align="center"><img src="assets/promotional/launchdap-temas-horizontal.png" alt="Os cinco temas do LaunchDAP, com faixas diferentes" width="100%"></p>
+
+O LaunchDAP transforma a tela inicial do celular em uma experiência dedicada à música. Ele combina reprodução em tela cheia, biblioteca local, controles de players compatíveis e uma gaveta para os aplicativos instalados. A beta é direcionada também a aparelhos mais antigos; a fluidez depende do modelo e da versão do Android.
+
+## Telas em cinco estilos
+
+Cada captura mostra uma faixa diferente no aparelho. Toque em uma imagem para abrir em tamanho original.
+
+<table>
+  <tr>
+    <td align="center" width="50%"><a href="assets/screenshots/tema-padrao.png"><img src="assets/screenshots/tema-padrao.png" width="280" alt="Tema padrão tocando Looking For Me"></a><br><strong>Tema padrão</strong><br><sub>Looking For Me · Gareth Donkin</sub></td>
+    <td align="center" width="50%"><a href="assets/screenshots/play-especial.png"><img src="assets/screenshots/play-especial.png" width="280" alt="Play especial tocando Had Enough"></a><br><strong>Play especial</strong><br><sub>Had Enough · Duckwrth</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="assets/screenshots/play-imersivo.png"><img src="assets/screenshots/play-imersivo.png" width="280" alt="Play imersivo tocando She Did It Again"></a><br><strong>Play imersivo</strong><br><sub>She Did It Again · Tyla</sub></td>
+    <td align="center"><a href="assets/screenshots/tema-amoled.png"><img src="assets/screenshots/tema-amoled.png" width="280" alt="Tema AMOLED tocando Waiting Room"></a><br><strong>Tema AMOLED</strong><br><sub>Waiting Room · Jenevieve e Jordan Ward</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="assets/screenshots/play-disco.png"><img src="assets/screenshots/play-disco.png" width="280" alt="Play disco tocando 5432ON"></a><br><strong>Play disco</strong><br><sub>5432ON · Lolo Zouaï</sub></td>
+    <td align="center"><strong>Escolha o estilo pela capa ou pelas configurações.</strong><br><sub>O contraste dos controles acompanha a arte do álbum nos temas compatíveis.</sub></td>
+  </tr>
+</table>
 
 ## O que você ganha
 
 - **Tela inicial de música:** capa em destaque, título e artista, controles, volume e progresso.
 - **Visual que acompanha o álbum:** gradiente baseado nas cores dominantes da capa e barras do sistema adaptadas ao tema.
-- **Estilo da tela inicial:** escolha as cores do álbum ou o tema de cor do Android; o relógio e a data podem ficar à esquerda, no centro, à direita ou ocultos.
-- **Modo deitado e em pé:** o player reorganiza capa e controles conforme a orientação, com títulos centralizados e espaçamento adaptável.
+- **Estilo da tela inicial:** escolha entre Tema padrão, Play especial, Play imersivo, Tema AMOLED e Play disco nas configurações ou segure a capa para abrir o seletor; o relógio e a data podem ficar à esquerda, no centro, à direita ou ocultos.
+- **Player 9:16:** apresenta uma faixa em destaque, com a capa por trás da barra de status, título grande, reprodução circular e transição suave da arte para a cor dominante.
+- **Player imersivo:** mostra a capa em tela cheia, acompanha o nome do player ativo, adapta o contraste à capa e oferece uma faixa compacta de letra com opções de tradução e ocultação.
+- **Modo deitado e em pé:** o tema se reorganiza para a orientação da tela; no modo horizontal, capa e controles usam uma composição ampla com espaçamento adaptável.
 - **Música local e offline:** navegue pelas faixas do aparelho, importe arquivos de áudio e filtre a biblioteca para MP3.
 - **Controle de reprodução:** fila, avançar, voltar, pausar, repetição, aleatório e controles na notificação.
 - **Outros players:** quando o Android e o app de música expõem uma sessão de mídia, o DAP pode mostrar a faixa atual e enviar comandos de reprodução.
 - **Letras:** busca automática na LRCLIB, além de letras fornecidas pelo player, incorporadas ao MP3 ou importadas como arquivo LRC. A beta também oferece romanização e tradução opcional para português e outros idiomas.
-- **Gaveta de apps:** usa uma superfície sólida baseada no tema Android; segure um aplicativo para abrir, ver informações, desinstalar, ocultar ou editar nome e ícone.
+- **Gaveta de apps:** usa uma superfície sólida baseada no tema Android e inclui busca; segure um aplicativo para abrir, ver informações, desinstalar, ocultar ou editar nome e ícone.
 - **Aparelhos modestos:** capas e ícones são carregados em segundo plano e o cache é limitado para reduzir o uso de memória. O resultado ainda depende do modelo do celular e da versão do Android.
 
 ## Instalar no celular

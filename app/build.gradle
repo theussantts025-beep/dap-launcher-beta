@@ -1,0 +1,18 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'br.daplauncher'
+    compileSdk 36
+    defaultConfig {
+        applicationId 'br.daplauncher'
+        minSdk 28
+        targetSdk 33
+        versionCode 3
+        versionName '0.0.2'
+    }
+    compileOptions {
+        encoding = 'UTF-8'
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
