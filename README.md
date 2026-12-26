@@ -12,12 +12,6 @@
   · <a href="#instalar-no-celular">Como instalar</a>
 </p>
 
-## Artes para divulgação
-
-<p align="center"><img src="assets/promotional/launchdap-capa-horizontal.png" alt="Apresentação horizontal do LaunchDAP" width="100%"></p>
-<p align="center"><img src="assets/promotional/launchdap-recursos-horizontal.png" alt="Recursos do LaunchDAP em formato horizontal" width="100%"></p>
-<p align="center"><img src="assets/promotional/launchdap-temas-horizontal.png" alt="Os cinco temas do LaunchDAP, com faixas diferentes" width="100%"></p>
-
 O LaunchDAP transforma a tela inicial do celular em uma experiência dedicada à música. Ele combina reprodução em tela cheia, biblioteca local, controles de players compatíveis e uma gaveta para os aplicativos instalados. A beta é direcionada também a aparelhos mais antigos; a fluidez depende do modelo e da versão do Android.
 
 ## Telas em cinco estilos
