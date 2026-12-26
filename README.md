@@ -5,6 +5,7 @@
 <h1 align="center">LaunchDAP</h1>
 <p align="center"><strong>Seu Android, com a música em primeiro plano.</strong></p>
 <p align="center">Beta 0.0.2 · Android 9 ou superior · Cinco temas de reprodução</p>
+<p align="center"><img src="assets/promotional/launchdap-github-showcase.png" alt="Apresentação do LaunchDAP, com o ícone, os cinco temas e telas reais do app" width="100%"></p>
 <p align="center">
   <a href="https://github.com/theussantts025-beep/dap-launcher-beta/raw/refs/heads/main/LaunchDAP-Beta-0.0.2.apk"><strong>Baixar APK</strong></a>
   · <a href="#telas-em-cinco-estilos">Ver os temas</a>
